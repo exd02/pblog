@@ -1,8 +1,6 @@
 ---
 title: Auto run Bitcoin Core on Arch Linux boot
 ---
-# Bitcoin Daemon Setup on Arch Linux (Omarchy)
-
 In my current setup, I have:
 
 - One SSD for Linux (Omarchy)  
@@ -52,7 +50,7 @@ bitcoin-cli -datadir="/run/media/exd/hd1/Bitcoin" getblockchaininfo
 > [!note]  
 > You can omit the command `-datadir` by adding it to your `bitcoin.conf`.
 
-You can check field `"verificationprogress": 0.9883585341114849`. This indicates that my local copy is 98.8% in comparison to the blockchain.
+You can check the field `"verificationprogress": 0.9883585341114849`. This indicates that your local copy is 98.8% in comparison to the blockchain.
 
 ---
 

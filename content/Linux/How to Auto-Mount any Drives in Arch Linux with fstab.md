@@ -70,7 +70,7 @@ UUID=54786EC5786EA608 /run/media/exd/hd1 ntfs3 rw,nosuid,nodev,relatime,uid=1000
 > [!note] 
 > Use the information gathered in [[content/linux/Mounting Disks with fstab#^mount-params|step 2]].
 
-### 7. Apply changes
+## 7. Apply changes
 
 Reboot or run the following to mount all fstab entries:
 ```sh
