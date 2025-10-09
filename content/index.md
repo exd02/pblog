@@ -1,7 +1,6 @@
 ---
 title: Welcome to my blog!
 ---
-
 # exd's Tech Journal
 
 ## What This Blog Is  
